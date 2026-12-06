@@ -12,6 +12,14 @@ Most of what I build sits between AI search and AI agents:
 
 Every GEO hypothesis gets tested on a portfolio of 200+ own domains before it reaches client work.
 
+### Live products
+
+- [geo-tool.com](https://www.geo-tool.com): measures whether AI search engines recommend a brand
+- [webmcp-tool.com](https://webmcp-tool.com): checks whether AI agents can actually use a website (WebMCP, MCP discovery, agent readiness)
+- [vibe-manufacturing.com](https://vibe-manufacturing.com): prototype sourcing agent with 121k+ indexed contract manufacturers and live MCP tools
+- [mcp-tool.com](https://mcp-tool.com): fixed-price builds that bring a product into ChatGPT and Claude as MCP tools
+- [llms-txt-generator.de](https://llms-txt-generator.de): generates llms.txt files so AI models can read and cite a website
+
 ### Selected projects
 
 - [agent-tracking](https://github.com/shufflethis/agent-tracking): circuit breaker, MCP security audit and fleet monitoring for Claude Code, Cursor, Codex CLI and Gemini CLI
