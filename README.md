@@ -19,6 +19,7 @@ Every GEO hypothesis gets tested on a portfolio of 200+ own domains before it re
 - [vibe-manufacturing.com](https://vibe-manufacturing.com): prototype sourcing agent with 121k+ indexed contract manufacturers and live MCP tools
 - [mcp-tool.com](https://mcp-tool.com): fixed-price builds that bring a product into ChatGPT and Claude as MCP tools
 - [llms-txt-generator.de](https://llms-txt-generator.de): generates llms.txt files so AI models can read and cite a website
+- [social-media-agenten.de](https://www.social-media-agenten.de): inhouse social media AI agent systems (BYOK, deterministic CI templates, Pre-Flight QA and closed-loop learning loops) by Agentifizierung
 
 ### Selected projects
 
@@ -26,5 +27,6 @@ Every GEO hypothesis gets tested on a portfolio of 200+ own domains before it re
 - [a2a-router](https://github.com/shufflethis/a2a-router): A2A to MCP bridge router with signed trust metadata
 - [mcp-scheduling-profile](https://github.com/shufflethis/mcp-scheduling-profile): vendor-neutral MCP profile for agentic appointment booking
 - [slack-to-buzz](https://github.com/shufflethis/slack-to-buzz): migration tool from Slack to Buzz
+- [linkedin-preflight-qa](https://github.com/shufflethis/linkedin-preflight-qa): zero-dependency German B2B LinkedIn Pre-Flight QA and anti-slop linter CLI
 
 Remote, working across US and European time zones · [LinkedIn](https://www.linkedin.com/in/wuebbe) · [X](https://x.com/wuebbe)
